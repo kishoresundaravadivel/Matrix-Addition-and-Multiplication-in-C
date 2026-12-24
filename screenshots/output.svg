@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" rx="18" fill="#111827"/>
+<rect x="0" y="0" width="900" height="48" rx="18" fill="#263244"/>
+<circle cx="28" cy="24" r="7" fill="#f87171"/><circle cx="52" cy="24" r="7" fill="#fbbf24"/><circle cx="76" cy="24" r="7" fill="#34d399"/>
+<text x="450" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#e5e7eb">Matrix Addition and Multiplication — Sample Console Output</text>
+<g font-family="Consolas,Menlo,monospace" font-size="18" fill="#e5e7eb">
+<text x="38" y="88" fill="#93c5fd">$ ./matrix</text>
+<text x="38" y="126">Enter rows and columns of first matrix: 2 2</text>
+<text x="38" y="160">Enter rows and columns of second matrix: 2 2</text>
+<text x="38" y="194">Enter elements of first matrix:</text>
+<text x="38" y="228">1 2</text><text x="38" y="262">3 4</text>
+<text x="38" y="296">Enter elements of second matrix:</text>
+<text x="38" y="330">5 6</text><text x="38" y="364">7 8</text>
+<text x="38" y="410" fill="#86efac">Matrix Addition:</text>
+<text x="38" y="442">6 8</text><text x="38" y="474">10 12</text>
+<text x="400" y="410" fill="#86efac">Matrix Multiplication:</text>
+<text x="400" y="442">19 22</text><text x="400" y="474">43 50</text>
+</g></svg>
